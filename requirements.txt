@@ -1,0 +1,3 @@
+# No runtime dependencies are required for the initial project scaffold.
+# Dependencies will be added only after the official AgenticX assessment
+# requirements identify the tools and libraries needed.
