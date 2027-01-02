@@ -1,0 +1,281 @@
+[
+  {
+    "question_id": "q001",
+    "question": "What is a program?",
+    "expected_answer": "A program is a sequence of instructions that specifies how to perform a computation.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [23],
+    "relevant_passage": "A program is a sequence of instructions that specifies how to perform a computation.",
+    "answerable": true
+  },
+  {
+    "question_id": "q002",
+    "question": "What do the Python operators +, -, and * perform?",
+    "expected_answer": "They perform addition, subtraction, and multiplication.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [25],
+    "relevant_passage": "The operators +, -, and * perform addition",
+    "answerable": true
+  },
+  {
+    "question_id": "q003",
+    "question": "What are the three value types illustrated in the Values and types section?",
+    "expected_answer": "Integer, floating-point number, and string.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [26],
+    "relevant_passage": "A value is one of the basic things a program works with",
+    "answerable": true
+  },
+  {
+    "question_id": "q004",
+    "question": "How are formal languages different from natural languages?",
+    "expected_answer": "Formal languages are designed by people for specific applications, while natural languages are spoken languages that evolved naturally.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [26],
+    "relevant_passage": "Formal languages are languages that are designed by people for specific applications.",
+    "answerable": true
+  },
+  {
+    "question_id": "q005",
+    "question": "What does an assignment statement do?",
+    "expected_answer": "It creates a new variable and gives it a value.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [31],
+    "relevant_passage": "An assignment statement creates a new variable and gives it a value:",
+    "answerable": true
+  },
+  {
+    "question_id": "q006",
+    "question": "What are the rules for starting and containing characters in a Python variable name?",
+    "expected_answer": "Variable names can contain letters and numbers, but cannot begin with a number.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [32],
+    "relevant_passage": "Variable names can be as long as you like.",
+    "answerable": true
+  },
+  {
+    "question_id": "q007",
+    "question": "What is an expression?",
+    "expected_answer": "An expression is a combination of values, variables, and operators.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [32],
+    "relevant_passage": "An expression is a combination of values, variables, and operators.",
+    "answerable": true
+  },
+  {
+    "question_id": "q008",
+    "question": "What is a statement?",
+    "expected_answer": "A statement is a unit of code that has an effect, such as creating a variable or displaying a value.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [32],
+    "relevant_passage": "A statement is a unit of code that has an effect",
+    "answerable": true
+  },
+  {
+    "question_id": "q009",
+    "question": "Which operator has the highest precedence in Python arithmetic expressions?",
+    "expected_answer": "Parentheses have the highest precedence.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [34],
+    "relevant_passage": "Parentheses have the highest precedence",
+    "answerable": true
+  },
+  {
+    "question_id": "q010",
+    "question": "What is a function call?",
+    "expected_answer": "A function call uses a function name followed by parentheses containing an argument; it runs the function and produces a result.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [39],
+    "relevant_passage": "The expression in parentheses is called the argument",
+    "answerable": true
+  },
+  {
+    "question_id": "q011",
+    "question": "What does an import statement do?",
+    "expected_answer": "It creates a module object containing related functions and variables.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [40],
+    "relevant_passage": "This statement creates a module object named math.",
+    "answerable": true
+  },
+  {
+    "question_id": "q012",
+    "question": "What is composition in programming?",
+    "expected_answer": "Composition means combining small building blocks, such as using a function call or expression as part of a larger expression.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [41],
+    "relevant_passage": "One of the most useful features of programming languages",
+    "answerable": true
+  },
+  {
+    "question_id": "q013",
+    "question": "What are parameters and arguments?",
+    "expected_answer": "Arguments are values passed to a function; inside the function, arguments are assigned to variables called parameters.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [43],
+    "relevant_passage": "Inside the function, the arguments are assigned to variables called parameters.",
+    "answerable": true
+  },
+  {
+    "question_id": "q014",
+    "question": "What does it mean for a variable to be local?",
+    "expected_answer": "A local variable is created inside a function and only exists inside that function.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [44],
+    "relevant_passage": "When you create a variable inside a function, it is local",
+    "answerable": true
+  },
+  {
+    "question_id": "q015",
+    "question": "What is the difference between a fruitful function and a void function?",
+    "expected_answer": "A fruitful function returns a result, while a void function performs an action but does not return a value.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [46],
+    "relevant_passage": "Some of the functions we have used, such as the math functions, return results",
+    "answerable": true
+  },
+  {
+    "question_id": "q016",
+    "question": "What does the floor division operator // do?",
+    "expected_answer": "It divides two numbers and rounds down to an integer.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [61],
+    "relevant_passage": "The floor division operator, //, divides two numbers and rounds down to an integer.",
+    "answerable": true
+  },
+  {
+    "question_id": "q017",
+    "question": "What is a boolean expression?",
+    "expected_answer": "A boolean expression is an expression whose value is either true or false.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [62],
+    "relevant_passage": "A boolean expression is an expression that is either true or false.",
+    "answerable": true
+  },
+  {
+    "question_id": "q018",
+    "question": "What are Python's three logical operators?",
+    "expected_answer": "and, or, and not.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [62],
+    "relevant_passage": "There are three logical operators: and, or, and not.",
+    "answerable": true
+  },
+  {
+    "question_id": "q019",
+    "question": "What is recursion?",
+    "expected_answer": "Recursion is the process of a function calling itself.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [65],
+    "relevant_passage": "A function that calls itself is recursive; the process of executing it is called recursion.",
+    "answerable": true
+  },
+  {
+    "question_id": "q020",
+    "question": "What does a return statement do?",
+    "expected_answer": "A return statement makes a function end immediately and return to the caller.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [73],
+    "relevant_passage": "Calling the function generates a return value",
+    "answerable": true
+  },
+  {
+    "question_id": "q021",
+    "question": "What does a while statement do?",
+    "expected_answer": "It repeatedly executes a sequence of statements as long as a condition remains true.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [86],
+    "relevant_passage": "The while statement",
+    "answerable": true
+  },
+  {
+    "question_id": "q022",
+    "question": "What does the break statement do?",
+    "expected_answer": "It exits the loop immediately.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [88],
+    "relevant_passage": "In that case you can use the break statement",
+    "answerable": true
+  },
+  {
+    "question_id": "q023",
+    "question": "What is a string?",
+    "expected_answer": "A string is a sequence of characters.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [93],
+    "relevant_passage": "A string is a sequence of characters.",
+    "answerable": true
+  },
+  {
+    "question_id": "q024",
+    "question": "What does the built-in len function return for a string?",
+    "expected_answer": "It returns the number of characters in the string.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [94],
+    "relevant_passage": "len is a built-in function",
+    "answerable": true
+  },
+  {
+    "question_id": "q025",
+    "question": "What is a string slice?",
+    "expected_answer": "A string slice is a substring selected by specifying a starting and ending index.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [95],
+    "relevant_passage": "A segment of a string is called a slice.",
+    "answerable": true
+  },
+  {
+    "question_id": "q026",
+    "question": "What does it mean that strings are immutable?",
+    "expected_answer": "A string cannot be changed after it is created.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [96],
+    "relevant_passage": "Strings are immutable",
+    "answerable": true
+  },
+  {
+    "question_id": "q027",
+    "question": "What does it mean that lists are mutable?",
+    "expected_answer": "A list can be changed after it is created.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [112],
+    "relevant_passage": "Lists are mutable",
+    "answerable": true
+  },
+  {
+    "question_id": "q028",
+    "question": "What is a list slice?",
+    "expected_answer": "A list slice is a segment of a list selected using a starting and ending index.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [113],
+    "relevant_passage": "The slice operator also works on lists",
+    "answerable": true
+  },
+  {
+    "question_id": "q029",
+    "question": "What is a dictionary?",
+    "expected_answer": "A dictionary is a mapping from keys to corresponding values.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [125],
+    "relevant_passage": "A dictionary is like a list, but more general.",
+    "answerable": true
+  },
+  {
+    "question_id": "q030",
+    "question": "What does it mean that tuples are immutable?",
+    "expected_answer": "A tuple cannot be changed after it is created.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [137],
+    "relevant_passage": "Tuples are immutable",
+    "answerable": true
+  },
+  {
+    "question_id": "q031",
+    "question": "What is Allen Downey's favorite color?",
+    "expected_answer": "The textbook does not provide Allen Downey's favorite color.",
+    "source_document": "data/thinkpython2.pdf",
+    "relevant_pages": [],
+    "relevant_passage": "",
+    "answerable": false
+  }
+]
